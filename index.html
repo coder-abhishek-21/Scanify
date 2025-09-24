@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Scanify | QR Code Generator</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <section class="hero-qr">
+    <div class="content">
+      <div class="left">
+        <h1><span style="color: rgb(255, 158, 31);">S</span>canify</h1>
+        <p>Our QR Code Generator makes sharing easier than ever! Just type your text or paste a URL, and in seconds you’ll have a ready-to-use QR code.</p>
+
+        <div class="wrapper">
+          <div class="form">
+            <input id="qr-input" type="text" spellcheck="false" placeholder="Enter text or URL">
+            <button id="generate-btn">Generate QR Code</button>
+          </div>
+          <div class="qr-code" id="qr-code"></div>
+          <button id="download-qr">Download QR</button>
+        </div>
+      </div>
+      <div class="right">
+        <div class="photo-frame">
+          <img src="white-Photoroom.png" alt="Profile Image">
+        </div>
+        <div class="name-line">
+          <span>@Abhishek Pandey</span>
+          <hr>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script src="app.js"></script>
+</body>
+</html>
